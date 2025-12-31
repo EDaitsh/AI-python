@@ -1,0 +1,60 @@
+# Copied from .venv/.gitignore
+# (Created: 2025-12-31)
+
+# Virtual environments
+.venv/
+
+# Python cache / compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# PyInstaller
+# Keep .spec if you want reproducible builds; otherwise add *.spec
+build/
+dist/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Type checkers / caches
+.mypy_cache/
+.pyre/
+
+# IDEs / editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Logs and temp files
+*.log
+*.tmp
+tmp/
+*.swp
+
+# Env / secrets
+.env
+.env.* 
+secrets.json
+credentials.json
+
+# Binary artifacts
+*.exe
+*.dll
+*.so
+*.pyd
